@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Fast Websites & Automation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+  <header class="max-w-5xl mx-auto p-6 flex items-center justify-between">
+    <h1 class="text-xl font-bold">Your Name</h1>
+    <nav class="space-x-4 text-sm">
+      <a href="#work" class="hover:underline">Work</a>
+      <a href="#products" class="hover:underline">Products</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </nav>
+  </header>
+
+  <section class="max-w-5xl mx-auto p-6 text-center">
+    <h2 class="text-3xl md:text-5xl font-extrabold leading-tight">
+      I build <span class="underline underline-offset-4">1-page websites</span> and
+      <span class="underline underline-offset-4">small automations</span> fast.
+    </h2>
+    <p class="mt-4 text-lg text-gray-600">Launch in 24 hours. Fixed price. Clear results.</p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="https://www.fiverr.com" class="px-5 py-3 rounded-xl border text-sm">Order on Fiverr</a>
+      <a href="#contact" class="px-5 py-3 rounded-xl bg-black text-white text-sm">Request a quote</a>
+    </div>
+  </section>
+
+  <section id="work" class="max-w-5xl mx-auto p-6">
+    <h3 class="text-2xl font-bold">What I deliver</h3>
+    <ul class="mt-4 grid md:grid-cols-3 gap-4 text-sm">
+      <li class="p-4 border rounded-xl">Responsive 1-page site (hero, features, contact)</li>
+      <li class="p-4 border rounded-xl">Excel/CSV cleanup or merge (Python)</li>
+      <li class="p-4 border rounded-xl">Google Sheets automation (Apps Script)</li>
+    </ul>
+  </section>
+
+  <section id="products" class="max-w-5xl mx-auto p-6">
+    <h3 class="text-2xl font-bold">Digital products</h3>
+    <ul class="mt-4 list-disc pl-6 text-sm text-gray-700">
+      <li><a class="underline" href="#">1-Page Website Starter Kit</a></li>
+      <li><a class="underline" href="#">Excel Cleaner (Python)</a></li>
+      <li><a class="underline" href="#">Sheets Merger (Apps Script)</a></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="max-w-5xl mx-auto p-6">
+    <h3 class="text-2xl font-bold">Contact</h3>
+    <p class="mt-2 text-sm">Email me: <a class="underline" href="mailto:your.name@example.com">your.name@example.com</a></p>
+  </section>
+
+  <footer class="max-w-5xl mx-auto p-6 text-xs text-gray-500">
+    © <span id="y"></span> Your Name. Fast delivery. Honest pricing.
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
